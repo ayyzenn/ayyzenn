@@ -1,12 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,60:161B22,100:7AA2F7&height=190&section=header&text=Saad%20Ahmad&fontSize=50&fontColor=E4E6EA&fontAlignY=36&desc=ML%20%26%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&descSize=16&descColor=A9B1D6&descAlignY=58&animation=fadeIn" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,60:161B22,100:7AA2F7&amp;height=190&amp;section=header&amp;text=Saad%20Ahmad&amp;fontSize=50&amp;fontColor=E4E6EA&amp;fontAlignY=36&amp;desc=ML%20and%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&amp;descSize=16&amp;descColor=A9B1D6&amp;descAlignY=58&amp;animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FFFFFF,60:EEF2FB,100:7AA2F7&amp;height=190&amp;section=header&amp;text=Saad%20Ahmad&amp;fontSize=50&amp;fontColor=1F2328&amp;fontAlignY=36&amp;desc=ML%20and%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&amp;descSize=16&amp;descColor=57606A&amp;descAlignY=58&amp;animation=fadeIn" alt="Saad Ahmad, ML and AI Engineer" width="100%"/>
+</picture>
 
-<a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=7AA2F7&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+detect+anomalies+in+live+Kubernetes+clusters.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
+<a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=5B7FD6&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+detect+anomalies+in+live+Kubernetes+clusters.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
 
-[![Site](https://img.shields.io/badge/ayyzenn.github.io-0D1117?style=flat-square&logo=hugo&logoColor=7AA2F7)](https://ayyzenn.github.io)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=7AA2F7)](https://www.linkedin.com/in/s-ayyzenn/)&nbsp;
-[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=7AA2F7)](mailto:saad.ahmad1024@gmail.com)
+<br/>
+
+[![Site](https://img.shields.io/badge/ayyzenn.github.io-3A64C8?style=flat-square&logo=hugo&logoColor=white)](https://ayyzenn.github.io)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3A64C8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/s-ayyzenn/)&nbsp;
+[![Email](https://img.shields.io/badge/Email-3A64C8?style=flat-square&logo=gmail&logoColor=white)](mailto:saad.ahmad1024@gmail.com)
 
 </div>
 
@@ -76,7 +81,7 @@ daily:     Arch Linux · i3 · Bash · Vim · Git
 <img src="about/vim-original.svg" width="34" title="Vim"/>
 </div>
 
-<br/>
+<br/><br/>
 
 ### `~/log`
 
@@ -93,12 +98,18 @@ daily:     Arch Linux · i3 · Bash · Vim · Git
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyzenn&hide_border=true&background=0D1117&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=A9B1D6&currStreakNum=E4E6EA&sideNums=E4E6EA&dates=565F89&stroke=161B22" height="165"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ayyzenn&amp;hide_border=true&amp;disable_animations=true&amp;date_format=M%20j%5B%2C%20Y%5D&amp;background=0D1117&amp;stroke=30363D&amp;ring=7AA2F7&amp;fire=7AA2F7&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=7AA2F7&amp;sideLabels=8B949E&amp;dates=8B949E"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyzenn&amp;hide_border=true&amp;disable_animations=true&amp;date_format=M%20j%5B%2C%20Y%5D&amp;background=FFFFFF&amp;stroke=D0D7DE&amp;ring=3A64C8&amp;fire=3A64C8&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;currStreakLabel=3A64C8&amp;sideLabels=57606A&amp;dates=57606A" alt="GitHub streak" height="165"/>
+</picture>
 
 <br/><br/>
 
 <sub><i>"They call us dreamers… but we are the ones who don't sleep."</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,40:161B22,100:0D1117&height=70&section=footer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7AA2F7,40:161B22,100:0D1117&amp;height=70&amp;section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7AA2F7,40:EEF2FB,100:FFFFFF&amp;height=70&amp;section=footer" alt="" width="100%"/>
+</picture>
 
 </div>
