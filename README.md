@@ -1,233 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:00D9FF&height=230&section=header&text=Saad%20Ahmad&fontSize=55&fontColor=FFFFFF&fontAlignY=35&desc=ayyzenn&descSize=20&descColor=00D9FF&descAlignY=55&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,60:161B22,100:7AA2F7&height=190&section=header&text=Saad%20Ahmad&fontSize=50&fontColor=E4E6EA&fontAlignY=36&desc=ML%20%26%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&descSize=16&descColor=A9B1D6&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<br/><br/>
+<a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=7AA2F7&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+detect+anomalies+in+live+Kubernetes+clusters.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=580&height=90&lines=I+build+infrastructure+that+builds+itself.;I+teach+machines+to+talk+to+databases.;Arch+Linux+%2B+i3.+No+desktop.+No+excuses." alt="Typing SVG" /></a>
-
-<br/><br/>
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/%20ayyzenn.github.io%20-0D1117?style=for-the-badge&logo=firefoxbrowser&logoColor=00D9FF)](https://ayyzenn.github.io)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/%20LinkedIn%20-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/s-ayyzenn/)&nbsp;
-[![Email](https://img.shields.io/badge/%20Email%20-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:saad.ahmad1024@gmail.com)
+[![Site](https://img.shields.io/badge/ayyzenn.github.io-0D1117?style=flat-square&logo=hugo&logoColor=7AA2F7)](https://ayyzenn.github.io)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=7AA2F7)](https://www.linkedin.com/in/s-ayyzenn/)&nbsp;
+[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=7AA2F7)](mailto:saad.ahmad1024@gmail.com)
 
 </div>
 
 <br/>
 
-## `$ whoami`
+### `~/whoami`
 
-> Student at **FAST NUCES**. I automate servers by day and build AI agents by night.
->
-> I write Ansible playbooks, design CI/CD pipelines, deploy containers — and then build RAG systems that let you query databases in plain English. Everything runs on my **Arch Linux + i3** machine. No cloud APIs. No hand-holding.
->
-> I also installed Gentoo from the minimal ISO once. Compiled everything from source. On purpose.
+I'm an **ML & AI engineer** from **FAST NUCES**, working on **AI agents**, **retrieval systems** and **time-series anomaly detection**.
 
-<br/>
+I started out in **DevOps**: Ansible, Jenkins, Docker, Kubernetes. I still use all of it. That is why my models leave the notebook. They run in containers, sit behind APIs, and get measured in a real cluster.
 
-## `$ cat /etc/skills`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="22"> &nbsp;DevOps & Infrastructure
-
-```yaml
-automation:
-  - Ansible Playbooks
-  - Terraform IaC
-  - Puppet & Chef
-
-containers:
-  - Docker
-  - Kubernetes
-  - Docker Compose
-
-ci_cd:
-  - Jenkins Pipelines
-  - GitHub Actions
-  - Automated Builds
-
-cloud:
-  - Microsoft Azure
-  - AWS
-  - DigitalOcean
-```
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://media.giphy.com/media/LMt9638dO8dftAjtco/giphy.gif" width="22"> &nbsp;AI & Intelligent Systems
-
-```yaml
-rag_systems:
-  - Multi-Agent RAG
-  - Text-to-SQL Agents
-  - HyDE & Query Decomposition
-
-frameworks:
-  - LangChain
-  - LangGraph
-  - LlamaIndex
-
-local_ai:
-  - Ollama (Llama, DeepSeek)
-  - ChromaDB
-  - Sentence-Transformers
-
-web_backends:
-  - FastAPI & Flask
-  - BeautifulSoup & Selenium
-  - PostgreSQL & MongoDB
-```
-
-</td>
-</tr>
-</table>
+I work on **Arch Linux + i3**, keep things local where I can, and write up what works on [my blog](https://ayyzenn.github.io/posts/).
 
 <br/>
 
-## `$ ls ~/projects/`
-
-<div align="center">
-
-|  | Project | Stack | What it does |
-|:---:|:---|:---|:---|
-| <img src="https://img.shields.io/badge/-AI-00D9FF?style=flat-square"/> | **Multi-Agent RAG** | ChromaDB + HyDE + LangChain | 3 agents collaborate — Router decides, Basic handles simple queries, Advanced decomposes complex ones |
-| <img src="https://img.shields.io/badge/-AI-00D9FF?style=flat-square"/> | **Text-to-SQL Agent** | Ollama + SQLAlchemy + LangChain | Ask a question in English. Get an answer from your database. No SQL needed |
-| <img src="https://img.shields.io/badge/-AI-00D9FF?style=flat-square"/> | **Local RAG System** | Ollama + ChromaDB + Transformers | Fully offline knowledge base. Your documents never leave your machine |
-| <img src="https://img.shields.io/badge/-DevOps-FF6B6B?style=flat-square"/> | **Jenkins + Docker Pipeline** | Jenkins + Docker + GitHub | Push to GitHub, Jenkins builds the image, runs the container. One click |
-| <img src="https://img.shields.io/badge/-DevOps-FF6B6B?style=flat-square"/> | **Ansible Automation** | Ansible + Docker + K8s | Playbooks that prepare Ubuntu servers into Kubernetes-ready nodes |
-| <img src="https://img.shields.io/badge/-Backend-A855F7?style=flat-square"/> | **Web Scraping API** | FastAPI + Flask + PostgreSQL + MongoDB | Scrapes websites, stores structured data, serves it through REST endpoints |
-| <img src="https://img.shields.io/badge/-Linux-FCD34D?style=flat-square"/> | **Gentoo from Scratch** | Minimal ISO + Patience | Compiled an entire OS from source on an old HP laptop. Because why not |
-
-</div>
-
-> Full walkthroughs for every project on my blog: **[ayyzenn.github.io](https://ayyzenn.github.io)**
-
-<br/>
-
-## `$ neofetch --tech-stack`
-
-<div align="center">
-
-<table>
-<tr><td colspan="4" align="center"><strong>Linux & Systems</strong></td></tr>
-<tr>
-<td align="center" width="110"><img src="about/archlinux-original.svg" width="40"/><br/><sub><b>Arch Linux</b></sub></td>
-<td align="center" width="110"><img src="about/ubuntu-original.svg" width="40"/><br/><sub><b>Ubuntu</b></sub></td>
-<td align="center" width="110"><img src="about/gentoo-original.svg" width="40"/><br/><sub><b>Gentoo</b></sub></td>
-<td align="center" width="110"><img src="about/debian-original.svg" width="40"/><br/><sub><b>Debian</b></sub></td>
-</tr>
-<tr>
-<td align="center"><img src="about/linux-original.svg" width="40"/><br/><sub><b>Linux</b></sub></td>
-<td align="center"><img src="about/bash-original.svg" width="40"/><br/><sub><b>Bash</b></sub></td>
-<td align="center"><img src="about/vim-original.svg" width="40"/><br/><sub><b>Vim</b></sub></td>
-<td align="center"><img src="about/ssh-original.svg" width="40"/><br/><sub><b>SSH</b></sub></td>
-</tr>
-</table>
-
-<table>
-<tr><td colspan="5" align="center"><strong>DevOps & Cloud</strong></td></tr>
-<tr>
-<td align="center" width="95"><img src="about/docker-original.svg" width="40"/><br/><sub><b>Docker</b></sub></td>
-<td align="center" width="95"><img src="about/kubernetes-original.svg" width="40"/><br/><sub><b>Kubernetes</b></sub></td>
-<td align="center" width="95"><img src="about/jenkins-original.svg" width="40"/><br/><sub><b>Jenkins</b></sub></td>
-<td align="center" width="95"><img src="about/ansible-original.svg" width="40"/><br/><sub><b>Ansible</b></sub></td>
-<td align="center" width="95"><img src="about/terraform-original.svg" width="40"/><br/><sub><b>Terraform</b></sub></td>
-</tr>
-<tr>
-<td align="center"><img src="about/azure-original.svg" width="40"/><br/><sub><b>Azure</b></sub></td>
-<td align="center"><img src="about/amazonwebservices-original-wordmark.svg" width="40"/><br/><sub><b>AWS</b></sub></td>
-<td align="center"><img src="about/git-original.svg" width="40"/><br/><sub><b>Git</b></sub></td>
-<td align="center"><img src="about/github-original.svg" width="40"/><br/><sub><b>GitHub</b></sub></td>
-<td align="center"><img src="about/grafana-original.svg" width="40"/><br/><sub><b>Grafana</b></sub></td>
-</tr>
-</table>
-
-<table>
-<tr><td colspan="4" align="center"><strong>AI / ML & Data</strong></td></tr>
-<tr>
-<td align="center" width="110"><img src="about/python-original.svg" width="40"/><br/><sub><b>Python</b></sub></td>
-<td align="center" width="110"><img src="about/jupyter-original.svg" width="40"/><br/><sub><b>Jupyter</b></sub></td>
-<td align="center" width="110"><img src="about/pandas-original.svg" width="40"/><br/><sub><b>Pandas</b></sub></td>
-<td align="center" width="110"><img src="about/numpy-original.svg" width="40"/><br/><sub><b>NumPy</b></sub></td>
-</tr>
-<tr>
-<td align="center"><img src="about/keras-original.svg" width="40"/><br/><sub><b>Keras</b></sub></td>
-<td align="center"><img src="about/mongodb-original.svg" width="40"/><br/><sub><b>MongoDB</b></sub></td>
-<td align="center"><img src="about/postgresql-original.svg" width="40"/><br/><sub><b>PostgreSQL</b></sub></td>
-<td align="center"><img src="about/selenium-original.svg" width="40"/><br/><sub><b>Selenium</b></sub></td>
-</tr>
-</table>
-
-<table>
-<tr><td colspan="4" align="center"><strong>Web & Dev Tools</strong></td></tr>
-<tr>
-<td align="center" width="110"><img src="about/fastapi-original.svg" width="40"/><br/><sub><b>FastAPI</b></sub></td>
-<td align="center" width="110"><img src="about/flask-original.svg" width="40"/><br/><sub><b>Flask</b></sub></td>
-<td align="center" width="110"><img src="about/django-plain.svg" width="40"/><br/><sub><b>Django</b></sub></td>
-<td align="center" width="110"><img src="about/html5-original.svg" width="40"/><br/><sub><b>HTML5</b></sub></td>
-</tr>
-<tr>
-<td align="center"><img src="about/javascript-original.svg" width="40"/><br/><sub><b>JavaScript</b></sub></td>
-<td align="center"><img src="about/hugo-original.svg" width="40"/><br/><sub><b>Hugo</b></sub></td>
-<td align="center"><img src="about/vscode-original.svg" width="40"/><br/><sub><b>VS Code</b></sub></td>
-<td align="center"><img src="about/c-original.svg" width="40"/><br/><sub><b>C</b></sub></td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-## `$ git log --oneline --graph`
+### `~/now`
 
 ```text
-2026 ─ * ── Combined both worlds. Ansible + Jenkins + Docker + AI agents.
-         |
-2025 ─ * ── Pivoted into AI. Built local LLMs, RAG systems, multi-agent architectures.
-         |
-2022 ─ * ── Deep dive into DevOps. Docker, Puppet, Chef, VoIP. Installed Gentoo.
-         |
-2021 ─ * ── Dual-booted Ubuntu. Learned SSH, Git, Azure. First real infra.
-         |
-2020 ─ * ── init: "Hello, this is my first blog post."
+▸ research   anomaly detection for Kubernetes & cloud telemetry
+             paper under review at Expert Systems with Applications
+▸ building   multi-agent systems with LangGraph: routing, tool use, grounded answers
+▸ running    local LLMs with Ollama, so data never leaves the machine
 ```
 
 <br/>
 
-## `$ htop`
+### `~/work`
+
+| | Project | What it is |
+|:--|:--|:--|
+| `research` | [**UASE-v2**](https://github.com/ayyzenn/uase) | Real-time anomaly detection for Kubernetes and cloud telemetry. Leakage-free evaluation of 14 detectors plus a rank-fusion ensemble. Tested on Yahoo S5, Microsoft Cloud Monitoring and our own synthetic Kubernetes dataset. |
+| `agents` | [**Agentic RAG**](https://github.com/ayyzenn/agentic_rag) | A router agent sends each question to a basic or an advanced generator. Uses HyDE, query decomposition and multi-query retrieval over ChromaDB. |
+| `agents` | [**Text-to-SQL**](https://github.com/ayyzenn/rag_text-to-sql) | Ask a database a question in plain English. An LLM writes the SQL, runs it and explains the result. |
+| `agents` | [**YouTube Q&A**](https://github.com/ayyzenn/youtube-video-qa) | A LangGraph + Gemini pipeline: fetch a transcript, summarize it, answer questions about it. |
+| `llm` | [**Local RAG**](https://github.com/ayyzenn/local-rag-ollama) | Fully offline retrieval with Ollama, ChromaDB and sentence-transformers. No API keys. |
+| `system` | [**Assessment Portal**](https://github.com/ayyzenn/assessment-submission-portal-v2.0) | A production LAN portal for exam papers and submissions. Django, Gunicorn and PostgreSQL, with Root, Instructor and Student roles. |
+| `infra` | [**Jenkins → Docker**](https://github.com/ayyzenn/jenkins-pipeline-demo) | Push to GitHub, Jenkins builds the image and runs the container. |
+
+<sub>Write-ups for most of these are on <a href="https://ayyzenn.github.io/projects/">ayyzenn.github.io/projects</a>.</sub>
+
+<br/>
+
+### `~/stack`
+
+```yaml
+ml:        scikit-learn · XGBoost · Keras · LSTM / CNN / transformers · ARIMA · pandas · NumPy
+agents:    LangGraph · LangChain · LlamaIndex · Ollama · Gemini · ChromaDB · HyDE
+serving:   FastAPI · Flask · Django · PostgreSQL · MongoDB
+infra:     Docker · Kubernetes · Ansible · Jenkins · Terraform · Prometheus · Grafana · AWS · Azure
+daily:     Arch Linux · i3 · Bash · Vim · Git
+```
 
 <div align="center">
-
-<a href="https://github.com/ayyzenn">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayyzenn&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&icon_color=00D9FF&title_color=00D9FF&bg_color=0D1117&ring_color=00D9FF"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=ayyzenn&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=00D9FF"/>
-</a>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayyzenn&theme=github-dark&hide_border=true&area=true&color=00D9FF&bg_color=0D1117&line=00D9FF&point=FFFFFF" width="95%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ayyzenn&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" width="95%"/>
-
+<img src="about/python-original.svg" width="34" title="Python"/>&nbsp;&nbsp;
+<img src="about/jupyter-original.svg" width="34" title="Jupyter"/>&nbsp;&nbsp;
+<img src="about/pandas-original.svg" width="34" title="pandas"/>&nbsp;&nbsp;
+<img src="about/numpy-original.svg" width="34" title="NumPy"/>&nbsp;&nbsp;
+<img src="about/keras-original.svg" width="34" title="Keras"/>&nbsp;&nbsp;
+<img src="about/fastapi-original.svg" width="34" title="FastAPI"/>&nbsp;&nbsp;
+<img src="about/postgresql-original.svg" width="34" title="PostgreSQL"/>&nbsp;&nbsp;
+<img src="about/docker-original.svg" width="34" title="Docker"/>&nbsp;&nbsp;
+<img src="about/kubernetes-original.svg" width="34" title="Kubernetes"/>&nbsp;&nbsp;
+<img src="about/ansible-original.svg" width="34" title="Ansible"/>&nbsp;&nbsp;
+<img src="about/jenkins-original.svg" width="34" title="Jenkins"/>&nbsp;&nbsp;
+<img src="about/grafana-original.svg" width="34" title="Grafana"/>&nbsp;&nbsp;
+<img src="about/archlinux-original.svg" width="34" title="Arch Linux"/>&nbsp;&nbsp;
+<img src="about/vim-original.svg" width="34" title="Vim"/>
 </div>
 
-<br/><br/>
+<br/>
+
+### `~/log`
+
+```text
+2026  paper submitted: real-time anomaly detection for Kubernetes & cloud telemetry
+2025  local LLMs, RAG, multi-agent systems, Text-to-SQL
+2024  final year project: anomaly detection in a live Kubernetes cluster
+2022  DevOps deep dive: Docker, Puppet, Chef; built Gentoo from source
+2021  Linux, SSH, Git, Azure: first real infrastructure
+2020  started writing at ayyzenn.github.io
+```
+
+<br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:00D9FF&height=80&section=footer" width="100%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyzenn&hide_border=true&background=0D1117&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7&sideLabels=A9B1D6&currStreakNum=E4E6EA&sideNums=E4E6EA&dates=565F89&stroke=161B22" height="165"/>
 
-*"They call us dreamers... But we are the ones who don't sleep."*
+<br/><br/>
 
-**[Read the blog →](https://ayyzenn.github.io)**
+<sub><i>"They call us dreamers… but we are the ones who don't sleep."</i></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,40:161B22,100:0D1117&height=70&section=footer" width="100%"/>
 
 </div>
