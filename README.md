@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/ayyzenn/ayyzenn/main/assets/header-light.svg" alt="Saad Ahmad, ML and AI Engineer" width="100%"/>
 </picture>
 
-<a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=5B7FD6&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+detect+anomalies+in+live+Kubernetes+clusters.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
+<a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=5B7FD6&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+train+models+and+automate+the+infra+they+run+on.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
 
 <br/>
 
@@ -19,9 +19,9 @@
 
 ### `~/whoami`
 
-I'm an **ML & AI engineer** from **FAST NUCES**, working on **AI agents**, **retrieval systems** and **time-series anomaly detection**.
+I'm an **ML & AI engineer** from **FAST NUCES**, working mostly on **machine learning**, **LLMs** and **AI agents**.
 
-I started out in **DevOps**: Ansible, Jenkins, Docker, Kubernetes. I still use all of it. That is why my models leave the notebook. They run in containers, sit behind APIs, and get measured in a real cluster.
+I also work in **DevOps**: Ansible, Jenkins, Docker, Kubernetes. That is why my models leave the notebook. They run in containers, sit behind APIs, and get measured in a real cluster.
 
 I work on **Arch Linux + i3**, keep things local where I can, and write up what works on [my blog](https://ayyzenn.github.io/posts/).
 
@@ -30,10 +30,9 @@ I work on **Arch Linux + i3**, keep things local where I can, and write up what 
 ### `~/now`
 
 ```text
-▸ research   anomaly detection for Kubernetes & cloud telemetry
-             paper under review at Expert Systems with Applications
 ▸ building   multi-agent systems with LangGraph: routing, tool use, grounded answers
 ▸ running    local LLMs with Ollama, so data never leaves the machine
+▸ shipping   ML services with Docker, Jenkins and Ansible
 ```
 
 <br/>
@@ -42,12 +41,12 @@ I work on **Arch Linux + i3**, keep things local where I can, and write up what 
 
 | | Project | What it is |
 |:--|:--|:--|
-| `research` | [**UASE-v2**](https://github.com/ayyzenn/uase) | Real-time anomaly detection for Kubernetes and cloud telemetry. Leakage-free evaluation of 14 detectors plus a rank-fusion ensemble. Tested on Yahoo S5, Microsoft Cloud Monitoring and our own synthetic Kubernetes dataset. |
 | `agents` | [**Agentic RAG**](https://github.com/ayyzenn/agentic_rag) | A router agent sends each question to a basic or an advanced generator. Uses HyDE, query decomposition and multi-query retrieval over ChromaDB. |
 | `agents` | [**Text-to-SQL**](https://github.com/ayyzenn/rag_text-to-sql) | Ask a database a question in plain English. An LLM writes the SQL, runs it and explains the result. |
 | `agents` | [**YouTube Q&A**](https://github.com/ayyzenn/youtube-video-qa) | A LangGraph + Gemini pipeline: fetch a transcript, summarize it, answer questions about it. |
 | `llm` | [**Local RAG**](https://github.com/ayyzenn/local-rag-ollama) | Fully offline retrieval with Ollama, ChromaDB and sentence-transformers. No API keys. |
 | `system` | [**Assessment Portal**](https://github.com/ayyzenn/assessment-submission-portal-v2.0) | A production LAN portal for exam papers and submissions. Django, Gunicorn and PostgreSQL, with Root, Instructor and Student roles. |
+| `ml` | [**Tesla Stock Prediction**](https://github.com/ayyzenn/Tesla-Stock-Price-Prediction-ML-Project) | Predicts next-day price direction with Logistic Regression, SVM and XGBoost, with feature engineering on OHLCV data. |
 | `infra` | [**Jenkins → Docker**](https://github.com/ayyzenn/jenkins-pipeline-demo) | Push to GitHub, Jenkins builds the image and runs the container. |
 
 <sub>Write-ups for most of these are on <a href="https://ayyzenn.github.io/projects/">ayyzenn.github.io/projects</a>.</sub>
@@ -86,9 +85,9 @@ daily:     Arch Linux · i3 · Bash · Vim · Git
 ### `~/log`
 
 ```text
-2026  paper submitted: real-time anomaly detection for Kubernetes & cloud telemetry
+2026  multi-agent systems with LangGraph; Jenkins + Docker CI/CD; Ansible for Kubernetes nodes
 2025  local LLMs, RAG, multi-agent systems, Text-to-SQL
-2024  final year project: anomaly detection in a live Kubernetes cluster
+2024  final year project: machine learning on a live Kubernetes cluster
 2022  DevOps deep dive: Docker, Puppet, Chef; built Gentoo from source
 2021  Linux, SSH, Git, Azure: first real infrastructure
 2020  started writing at ayyzenn.github.io

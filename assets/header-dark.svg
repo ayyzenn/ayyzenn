@@ -9,5 +9,5 @@
 </style>
 <g mask="url(#m)"><g filter="url(#b)" opacity="0.45"><circle cx="250" cy="90" r="130" fill="#7AA2F7"><animateTransform attributeName="transform" type="translate" values="0 0;120 25;0 0" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle><circle cx="600" cy="120" r="150" fill="#BB9AF7"><animateTransform attributeName="transform" type="translate" values="0 0;-140 -20;0 0" dur="17s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle><circle cx="430" cy="60" r="110" fill="#3D59A1"><animateTransform attributeName="transform" type="translate" values="0 0;80 40;0 0" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle></g></g>
 <text x="50%" y="100" text-anchor="middle" class="name">Saad Ahmad</text>
-<text x="50%" y="136" text-anchor="middle" class="sub">ML &amp; AI Engineer · Agents · Anomaly Detection</text>
+<text x="50%" y="136" text-anchor="middle" class="sub">ML &amp; AI Engineer · AI Agents · DevOps</text>
 </svg>
