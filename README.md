@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,60:161B22,100:7AA2F7&amp;height=190&amp;section=header&amp;text=Saad%20Ahmad&amp;fontSize=50&amp;fontColor=E4E6EA&amp;fontAlignY=36&amp;desc=ML%20and%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&amp;descSize=16&amp;descColor=A9B1D6&amp;descAlignY=58"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FFFFFF,60:EEF2FB,100:7AA2F7&amp;height=190&amp;section=header&amp;text=Saad%20Ahmad&amp;fontSize=50&amp;fontColor=1F2328&amp;fontAlignY=36&amp;desc=ML%20and%20AI%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Anomaly%20Detection&amp;descSize=16&amp;descColor=57606A&amp;descAlignY=58" alt="Saad Ahmad, ML and AI Engineer" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayyzenn/ayyzenn/main/assets/header-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ayyzenn/ayyzenn/main/assets/header-light.svg" alt="Saad Ahmad, ML and AI Engineer" width="100%"/>
 </picture>
 
 <a href="https://ayyzenn.github.io"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=5B7FD6&center=true&vCenter=true&width=620&height=40&lines=I+build+AI+agents+that+work+on+real+data.;I+detect+anomalies+in+live+Kubernetes+clusters.;Models+are+easy.+Shipping+them+is+the+job." alt="typing"/></a>
@@ -108,8 +108,8 @@ daily:     Arch Linux · i3 · Bash · Vim · Git
 <sub><i>"They call us dreamers… but we are the ones who don't sleep."</i></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7AA2F7,40:161B22,100:0D1117&amp;height=70&amp;section=footer"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7AA2F7,40:EEF2FB,100:FFFFFF&amp;height=70&amp;section=footer" alt="" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayyzenn/ayyzenn/main/assets/footer-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ayyzenn/ayyzenn/main/assets/footer-light.svg" alt="" width="100%"/>
 </picture>
 
 </div>

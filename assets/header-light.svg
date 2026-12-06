@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200" fill="none">
+<defs><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<radialGradient id="fadeX" cx=".5" cy=".5" r=".5"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="m"><ellipse cx="427.0" cy="100.0" rx="427.0" ry="100.0" fill="url(#fadeX)"/></mask></defs>
+<style>
+.name{font:800 52px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328;letter-spacing:-1px;animation:rise 1.2s ease-out both}
+.sub{font:500 17px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#57606A;letter-spacing:.5px;animation:rise 1.2s .25s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+<g mask="url(#m)"><g filter="url(#b)" opacity="0.3"><circle cx="250" cy="90" r="130" fill="#3A64C8"><animateTransform attributeName="transform" type="translate" values="0 0;120 25;0 0" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle><circle cx="600" cy="120" r="150" fill="#8A5CF5"><animateTransform attributeName="transform" type="translate" values="0 0;-140 -20;0 0" dur="17s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle><circle cx="430" cy="60" r="110" fill="#9DB6F0"><animateTransform attributeName="transform" type="translate" values="0 0;80 40;0 0" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle></g></g>
+<text x="50%" y="100" text-anchor="middle" class="name">Saad Ahmad</text>
+<text x="50%" y="136" text-anchor="middle" class="sub">ML &amp; AI Engineer · Agents · Anomaly Detection</text>
+</svg>

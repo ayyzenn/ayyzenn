@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="40" viewBox="0 0 854 40" fill="none">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7AA2F7" stop-opacity="0"/>
+<stop offset=".5" stop-color="#7AA2F7"/><stop offset="1" stop-color="#BB9AF7" stop-opacity="0"/></linearGradient></defs>
+<style>.sw{animation:sw 5s ease-in-out infinite alternate} @keyframes sw{from{transform:translateX(-250px)}to{transform:translateX(704px)}}</style>
+<rect x="0" y="19" width="854" height="1" fill="#30363D"/>
+<rect x="0" y="18" width="400" height="3" rx="1.5" fill="url(#g)" class="sw"/>
+</svg>
